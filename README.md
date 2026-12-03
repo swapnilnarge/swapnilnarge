@@ -15,45 +15,58 @@
 
 ### 👨‍💻 About Me
 
-I am a backend-focused software developer building a strong foundation in **Core Java**, object-oriented design, and concurrency, while transitioning into **Spring Boot** and relational database engineering.
+I am a backend-focused software developer building a strong foundation in **Core Java**, object-oriented design, and concurrency, while building RESTful services with **Spring Boot** and relational databases.
 
-- 🔭 **Currently Working On:** Building RESTful backend services with **Spring Boot** and **PostgreSQL**, alongside strengthening Data Structures & Algorithms in Java.
-- ⚙️ **Core Strengths:** OOP design principles, Java Collections, Stream API & Lambdas, modern Java (`Records`, `Sealed Classes`), and multithreading fundamentals.
-- 🧠 **Problem Solving:** Practicing algorithmic patterns on **LeetCode** and participating in timed contests on **CodeChef**.
+- 🔭 **Currently Working On:** Developing RESTful backend services with **Spring Boot**, **PostgreSQL**, and **Docker**, alongside practicing Data Structures & Algorithms in Java.
+- ⚙️ **Core Strengths:** OOP & SOLID design, Java Collections, Stream API & Lambdas, modern Java (`Records`, `Sealed Classes`), and multithreaded concurrency.
+- 🧠 **Problem Solving:** Practicing algorithmic patterns on **LeetCode** and competing in rated contests on **CodeChef**.
 - 🎓 **Background:** Pursuing a **Master of Computer Applications (MCA)** with a **B.Sc. in Computer Science**.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+<h3 align="center">🛠️ Tech Stack &amp; Tools</h3>
 
-#### **Languages & Backend**
-![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-161B22?style=for-the-badge&logo=springboot&logoColor=6DB33F)
-![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
-![REST APIs](https://img.shields.io/badge/REST_APIs-161B22?style=for-the-badge&logo=fastapi&logoColor=009688)
+<p align="center"><b>Languages &amp; Backend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,spring,maven" alt="Java, Python, Spring Boot, Maven" /><br/>
+  <sub><code>Java</code> · <code>Python</code> · <code>Spring Boot</code> · <code>Maven</code></sub>
+</p>
 
-#### **Databases**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
+<p align="center"><b>Databases</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL" /><br/>
+  <sub><code>PostgreSQL</code> · <code>MySQL</code></sub>
+</p>
 
-#### **Developer Tools**
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-161B22?style=for-the-badge&logo=intellijidea&logoColor=FE315D)
-![PyCharm](https://img.shields.io/badge/PyCharm-161B22?style=for-the-badge&logo=pycharm&logoColor=21D789)
-![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![Git Bash](https://img.shields.io/badge/Git_Bash-161B22?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
-![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Postman](https://img.shields.io/badge/Postman-161B22?style=for-the-badge&logo=postman&logoColor=FF6C37)
+<p align="center"><b>Developer Tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=idea,vscode,git,github,bash,docker,postman" alt="IntelliJ IDEA, VS Code, Git, GitHub, Git Bash, Docker, Postman" /><br/>
+  <sub><code>IntelliJ IDEA</code> · <code>VS Code</code> · <code>Git</code> · <code>GitHub</code> · <code>Git Bash</code> · <code>Docker</code> · <code>Postman</code></sub>
+</p>
 
-#### **Core Concepts**
-`OOP & SOLID` · `Collections & Comparators` · `Stream API & Lambdas` · `Multithreading & Concurrency` · `SQL Normalization & Indexing` · `ACID Transactions`
+<p align="center"><b>🚀 On My Roadmap</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=hibernate,githubactions,redis,kafka,aws,mongodb" alt="Hibernate, GitHub Actions, Redis, Kafka, AWS, MongoDB" /><br/>
+  <sub><code>Hibernate</code> · <code>GitHub Actions</code> · <code>Redis</code> · <code>Kafka</code> · <code>AWS</code> · <code>MongoDB</code></sub>
+</p>
+
+<p align="center"><b>Core Concepts</b></p>
+<p align="center">
+  <code>OOP &amp; SOLID</code> · <code>Collections &amp; Comparators</code> · <code>Stream API &amp; Lambdas</code> · <code>Multithreading &amp; Concurrency</code> · <code>SQL Normalization &amp; Indexing</code> · <code>ACID Transactions</code>
+</p>
 
 ---
 
 ### 📂 Featured Repositories
 
-- 📌 **[core-java-learning](https://github.com/Swapnilnarge/core-java-learning)** — A structured, domain-packaged repository documenting Core Java fundamentals, modern syntax (`Records`, `Sealed Classes`, `Optional`), Collections, Streams, and multithreaded patterns.
-- 📌 **[vaultwire](https://github.com/swapnilnarge/vaultwire)** — *(In Progress)* An ACID-compliant double-entry financial ledger & wallet REST API built with Java, Spring Boot, and PostgreSQL.
+- 📌 **[dsa-solutions](https://github.com/swapnilnarge/dsa-solutions)** — Structured Java implementations of Data Structures and Algorithms problems from LeetCode and CodeChef practice, focused on clean logic and optimal time/space complexity.
+  <br/><sub>`Java` · `DSA` · `LeetCode` · `Algorithms`</sub>
+
+- 📌 **[vaultwire](https://github.com/swapnilnarge/vaultwire)** — *(In Progress)* An ACID-compliant double-entry financial ledger & wallet REST API with atomic transfers and schema migrations.
+  <br/><sub>`Java 21` · `Spring Boot` · `PostgreSQL` · `Docker`</sub>
+
+- 📌 **[core-java-learning](https://github.com/swapnilnarge/core-java-learning)** — A domain-packaged repository documenting Core Java fundamentals, modern syntax (`Records`, `Sealed Classes`, `Optional`), Collections, Streams, and concurrency patterns.
+  <br/><sub>`Java` · `OOP` · `Collections` · `Streams` · `Concurrency`</sub>
 
 ---
 
