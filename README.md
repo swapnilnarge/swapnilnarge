@@ -2,7 +2,8 @@
 
 # Hi, I'm Swapnil Narge 👋
 
-### Backend Software Developer 
+### Backend Software Developer
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swapnil-narge-94064b294)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Swapnilnarge/)
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/swapnilnarge)
@@ -27,13 +28,13 @@ I am a backend-focused software developer building a strong foundation in **Core
 
 <p align="center">
   <b>Backend &amp; Databases</b><br/>
-  <img src="https://skillicons.dev/icons?i=java,py,spring,hibernate,maven,postgres,mysql" alt="Java, Python, Spring Boot, Hibernate, Maven, PostgreSQL, MySQL" /><br/>
+  <img src="https://skillicons.dev/icons?i=java,py,spring,hibernate,maven,postgres,mysql" width="336" alt="Java, Python, Spring Boot, Hibernate, Maven, PostgreSQL, MySQL" /><br/>
   <sub><code>Java</code> · <code>Python</code> · <code>Spring Boot</code> · <code>Hibernate (JPA)</code> · <code>Maven</code> · <code>PostgreSQL</code> · <code>MySQL</code></sub>
 </p>
 
 <p align="center">
   <b>Developer Tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=idea,git,github,docker,postman" alt="IntelliJ IDEA, Git, GitHub, Docker, Postman" /><br/>
+  <img src="https://skillicons.dev/icons?i=idea,git,github,docker,postman" width="238" alt="IntelliJ IDEA, Git, GitHub, Docker, Postman" /><br/>
   <sub><code>IntelliJ IDEA</code> · <code>Git</code> · <code>GitHub</code> · <code>Docker</code> · <code>Postman</code></sub>
 </p>
 
