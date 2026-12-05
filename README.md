@@ -26,35 +26,23 @@ I am a backend-focused software developer building a strong foundation in **Core
 
 <h3 align="center">🛠️ Tech Stack &amp; Tools</h3>
 
-<p align="center"><b>Languages &amp; Backend</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,py,spring,maven" alt="Java, Python, Spring Boot, Maven" /><br/>
-  <sub><code>Java</code> · <code>Python</code> · <code>Spring Boot</code> · <code>Maven</code></sub>
+  <b>Backend &amp; Databases</b><br/>
+  <img src="https://skillicons.dev/icons?i=java,py,spring,hibernate,maven,postgres,mysql" height="42" alt="Java, Python, Spring Boot, Hibernate, Maven, PostgreSQL, MySQL" /><br/>
+  <sub><code>Java</code> · <code>Python</code> · <code>Spring Boot</code> · <code>Hibernate (JPA)</code> · <code>Maven</code> · <code>PostgreSQL</code> · <code>MySQL</code></sub>
 </p>
 
-<p align="center"><b>Databases</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL" /><br/>
-  <sub><code>PostgreSQL</code> · <code>MySQL</code></sub>
+  <b>Developer Tools</b><br/>
+  <img src="https://skillicons.dev/icons?i=idea,git,github,docker,postman" height="42" alt="IntelliJ IDEA, Git, GitHub, Docker, Postman" /><br/>
+  <sub><code>IntelliJ IDEA</code> · <code>Git</code> · <code>GitHub</code> · <code>Docker</code> · <code>Postman</code></sub>
 </p>
 
-<p align="center"><b>Developer Tools</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=idea,vscode,git,github,bash,docker,postman" alt="IntelliJ IDEA, VS Code, Git, GitHub, Git Bash, Docker, Postman" /><br/>
-  <sub><code>IntelliJ IDEA</code> · <code>VS Code</code> · <code>Git</code> · <code>GitHub</code> · <code>Git Bash</code> · <code>Docker</code> · <code>Postman</code></sub>
+  <b>Core Concepts &amp; Current Prep</b><br/>
+  <sub><code>OOP &amp; SOLID</code> · <code>Collections &amp; Streams</code> · <code>Concurrency</code> · <code>SQL Indexing</code> · <code>ACID Transactions</code></sub><br/>
+  <sub>🚀 <b>Learning Now:</b> <code>MongoDB (Associate Developer prep)</code> · <code>AWS (Cloud Practitioner prep)</code></sub>
 </p>
-
-<p align="center"><b>🚀 On My Roadmap</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=hibernate,githubactions,redis,kafka,aws,mongodb" alt="Hibernate, GitHub Actions, Redis, Kafka, AWS, MongoDB" /><br/>
-  <sub><code>Hibernate</code> · <code>GitHub Actions</code> · <code>Redis</code> · <code>Kafka</code> · <code>AWS</code> · <code>MongoDB</code></sub>
-</p>
-
-<p align="center"><b>Core Concepts</b></p>
-<p align="center">
-  <code>OOP &amp; SOLID</code> · <code>Collections &amp; Comparators</code> · <code>Stream API &amp; Lambdas</code> · <code>Multithreading &amp; Concurrency</code> · <code>SQL Normalization &amp; Indexing</code> · <code>ACID Transactions</code>
-</p>
-
 ---
 
 ### 📂 Featured Repositories
