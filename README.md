@@ -2,8 +2,7 @@
 
 # Hi, I'm Swapnil Narge 👋
 
-### Backend Software Developer · Core Java & Concurrency · Spring Boot
-
+### Backend Software Developer 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swapnil-narge-94064b294)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Swapnilnarge/)
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/swapnilnarge)
@@ -28,21 +27,21 @@ I am a backend-focused software developer building a strong foundation in **Core
 
 <p align="center">
   <b>Backend &amp; Databases</b><br/>
-  <img src="https://skillicons.dev/icons?i=java,py,spring,hibernate,maven,postgres,mysql" height="42" alt="Java, Python, Spring Boot, Hibernate, Maven, PostgreSQL, MySQL" /><br/>
+  <img src="https://skillicons.dev/icons?i=java,py,spring,hibernate,maven,postgres,mysql" alt="Java, Python, Spring Boot, Hibernate, Maven, PostgreSQL, MySQL" /><br/>
   <sub><code>Java</code> · <code>Python</code> · <code>Spring Boot</code> · <code>Hibernate (JPA)</code> · <code>Maven</code> · <code>PostgreSQL</code> · <code>MySQL</code></sub>
 </p>
 
 <p align="center">
   <b>Developer Tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=idea,git,github,docker,postman" height="42" alt="IntelliJ IDEA, Git, GitHub, Docker, Postman" /><br/>
+  <img src="https://skillicons.dev/icons?i=idea,git,github,docker,postman" alt="IntelliJ IDEA, Git, GitHub, Docker, Postman" /><br/>
   <sub><code>IntelliJ IDEA</code> · <code>Git</code> · <code>GitHub</code> · <code>Docker</code> · <code>Postman</code></sub>
 </p>
 
 <p align="center">
-  <b>Core Concepts &amp; Current Prep</b><br/>
-  <sub><code>OOP &amp; SOLID</code> · <code>Collections &amp; Streams</code> · <code>Concurrency</code> · <code>SQL Indexing</code> · <code>ACID Transactions</code></sub><br/>
-  <sub>🚀 <b>Learning Now:</b> <code>MongoDB (Associate Developer prep)</code> · <code>AWS (Cloud Practitioner prep)</code></sub>
+  <b>Core Concepts</b><br/>
+  <sub><code>OOP &amp; SOLID</code> · <code>Collections &amp; Streams</code> · <code>Concurrency</code> · <code>SQL Indexing</code> · <code>ACID Transactions</code></sub>
 </p>
+
 ---
 
 ### 📂 Featured Repositories
@@ -60,7 +59,7 @@ I am a backend-focused software developer building a strong foundation in **Core
 
 ### 🎯 Current Focus
 
-- [x] Master Core Java package architecture, Collections, Streams, and modern syntax
+- [x] Build a strong foundation in Core Java package architecture, Collections, Streams, and modern syntax
 - [ ] Build backend REST APIs with Spring Boot, Spring Data JPA, and PostgreSQL
 - [ ] Strengthen Data Structures & Algorithms problem-solving in Java
 
